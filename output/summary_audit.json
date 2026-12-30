@@ -1,0 +1,68 @@
+{
+  "company": "BrightPath Solutions",
+  "quarter": "Q4-2026",
+  "active_high_salary_employees": 4,
+  "total_monthly_salary": 235000,
+  "active_projects_count": 3,
+  "total_active_project_budget": 550000,
+  "employees": [
+    {
+      "id": "E101",
+      "name": "KIRAN",
+      "department": "IT",
+      "city": "Hyderabad",
+      "monthly_salary": 55000,
+      "annual_salary": 660000
+    },
+    {
+      "id": "E103",
+      "name": "RAVI",
+      "department": "IT",
+      "city": "Chennai",
+      "monthly_salary": 62000,
+      "annual_salary": 744000
+    },
+    {
+      "id": "E105",
+      "name": "ARJUN",
+      "department": "Sales",
+      "city": "Hyderabad",
+      "monthly_salary": 48000,
+      "annual_salary": 576000
+    },
+    {
+      "id": "E107",
+      "name": "VIKRAM",
+      "department": "IT",
+      "city": "Bangalore",
+      "monthly_salary": 70000,
+      "annual_salary": 840000
+    }
+  ],
+  "projects": [
+    {
+      "project_id": "P101",
+      "title": "Payroll Portal",
+      "department": "IT",
+      "lead_name": "Kiran",
+      "budget": 250000,
+      "tag_count": 3
+    },
+    {
+      "project_id": "P103",
+      "title": "Inventory Tracker",
+      "department": "IT",
+      "lead_name": "Vikram",
+      "budget": 180000,
+      "tag_count": 2
+    },
+    {
+      "project_id": "P104",
+      "title": "Sales Dashboard",
+      "department": "Sales",
+      "lead_name": "Arjun",
+      "budget": 120000,
+      "tag_count": 2
+    }
+  ]
+}

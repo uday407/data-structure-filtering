@@ -1,0 +1,54 @@
+{
+  "company": "BrightPath Solutions",
+  "quarter": "Q4-2026",
+  "projects": [
+    {
+      "project_id": "P101",
+      "title": "Payroll Portal",
+      "department": "IT",
+      "status": "active",
+      "budget": 250000,
+      "lead": {
+        "name": "Kiran",
+        "experience_years": 3
+      },
+      "tags": ["web", "backend", "priority"]
+    },
+    {
+      "project_id": "P102",
+      "title": "Old CRM Cleanup",
+      "department": "Sales",
+      "status": "completed",
+      "budget": 90000,
+      "lead": {
+        "name": "Sneha",
+        "experience_years": 2
+      },
+      "tags": ["maintenance"]
+    },
+    {
+      "project_id": "P103",
+      "title": "Inventory Tracker",
+      "department": "IT",
+      "status": "active",
+      "budget": 180000,
+      "lead": {
+        "name": "Vikram",
+        "experience_years": 4
+      },
+      "tags": ["data", "automation"]
+    },
+    {
+      "project_id": "P104",
+      "title": "Sales Dashboard",
+      "department": "Sales",
+      "status": "active",
+      "budget": 120000,
+      "lead": {
+        "name": "Arjun",
+        "experience_years": 2
+      },
+      "tags": ["analytics", "reporting"]
+    }
+  ]
+}

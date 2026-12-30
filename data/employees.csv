@@ -1,0 +1,9 @@
+id,name,department,city,salary,status
+E101,Kiran,IT,Hyderabad,55000,Active
+E102,Priya,HR,Bangalore,38000,Active
+E103,Ravi,IT,Chennai,62000,Active
+E104,Sneha,Sales,Mumbai,45000,Inactive
+E105,Arjun,Sales,Hyderabad,48000,Active
+E106,Meena,Finance,Pune,35000,Active
+E107,Vikram,IT,Bangalore,70000,Active
+E108,Divya,HR,Delhi,42000,Inactive
